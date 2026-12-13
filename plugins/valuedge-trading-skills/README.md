@@ -12,6 +12,23 @@ Research stock trading setups, calculate risk, test historical strategies, and r
 | "Compare my saved backtests and audit whether the evidence is comparable." | Reviews existing results without automatically running another simulation. |
 | "Help me draft a playbook and a weekly review checklist." | Produces a user-controlled plan and original educational exercises. |
 
+## Work through a trade without connecting
+
+Suppose a fictional trader sets a 250 loss budget, a 50 entry, a 49.20 stop and a 0.02 round-trip cost per share, all in the same currency. With no other fees or limits, 304 whole shares risk 249.28 at the assumed fill. Share 305 raises the loss to 250.10. A gap to 48.50 changes the loss to 462.08. This comparison tests the assumptions behind the budget. It does not recommend an order.
+
+## What leaves Claude
+
+The worked example needs no network request. For a connected task Claude uses the ValuEdge servers listed here.
+
+The four supported ValuEdge connections receive different inputs. The screener receives filters and market selection. Technical analysis receives security identifiers and indicator settings. Market data receives the requested market, event or date range. Trading receives strategy inputs or a scoped journal request, including approved plan content for an explicit save. The service can return matching securities, dated indicators, market context, simulation results and authorized records. A simulation may use an allowance or save results as described below.
+
+- valuedge-screener · https://valuedge.app/mcp/screener
+- valuedge-technical-analysis · https://valuedge.app/mcp/technical-analysis
+- valuedge-market-data · https://valuedge.app/mcp/market-data
+- valuedge-trading · https://valuedge.app/mcp/trading
+
+Use Claude’s normal sign-in and permission prompts for protected data. Keep personal identifiers and credentials out of prompts. No local program, hook, background task or remote instruction loader ships with these skills. The skills never submit feedback automatically. If a connection is unavailable, the user can still work through an example in the conversation.
+
 ## Connected tool permissions
 
 The four ValuEdge connections expose tools that can send product feedback to ValuEdge. The Trading Journal & Backtesting connection also exposes tools that can save and edit account records, clear journal content, and permanently delete manually recorded transactions in ValuEdge. This section covers the full connector permissions, including tools the Trading Skills workflows do not call.
@@ -67,4 +84,4 @@ For a requested tool call, Claude sends only the necessary symbols, filters, dat
 
 Research and education only; not personalized financial advice. Decisions remain with the user. Trading involves risk, including loss of principal; simulated or historical performance does not guarantee future results.
 
-[Connect to ValuEdge](https://valuedge.app/connect/trading-journal-mcp?utm_source=claude.ai&utm_medium=referral&utm_campaign=trading_skills_plugin&utm_content=setup) · [Support](https://valuedge.app/contact)
+[Connect to ValuEdge](https://valuedge.app/connect/trading-journal-mcp) · [Support](https://valuedge.app/contact)
