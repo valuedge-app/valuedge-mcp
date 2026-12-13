@@ -20,10 +20,24 @@ This plugin packages four investing skills with the ValuEdge connector. ValuEdge
 ## How it works
 
 1. Try a ticker lookup or a basic fair-value question. Where Claude offers guest access, you can get the dated estimate before signing in.
-2. Connect a ValuEdge account when you want to run a screen or open your saved research. You can create a free account. Access depends on the tool, your plan and your remaining allowance. [ValuEdge setup guide](https://valuedge.app/connect?utm_source=claude.ai&utm_medium=referral&utm_campaign=investing_plugin&utm_content=setup)
+2. Connect a ValuEdge account when you want to run a screen or open your saved research. You can create a free account. Access depends on the tool, your plan and your remaining allowance. [ValuEdge setup guide](https://valuedge.app/connect)
 3. Pick a name to research further or save it to your watchlist. Return later to check the investment idea against updated data.
 
 The skills can also explain general methods or work with holdings and cited data you supply. ValuEdge fair values are model estimates. The plugin cannot place trades or move funds.
+
+## Try a valuation check using supplied figures
+
+A fictional business has an estimated value of 100 per share and a price of 75 in the same currency. The margin of safety is 25% of the estimate. A move from 75 to 100 would be 33.3% of the price. Those two percentages answer different questions. Cut the estimate to 70 and the apparent discount becomes a premium. Ask which operating assumption could cause that change.
+
+## What leaves Claude
+
+The worked example needs no network request. For a connected task Claude uses the ValuEdge servers listed here.
+
+The ValuEdge connection can receive a security identifier, exchange, comparison group, screening filters or an authorized portfolio or watchlist identifier. It can return dated research, coverage limits and authorized holdings. Only a separately confirmed request to save an idea sends a watchlist change through these skills. The connector exposes additional actions listed below.
+
+- valuedge · https://valuedge.app/mcp
+
+Use Claude’s normal sign-in and permission prompts for protected data. Keep personal identifiers and credentials out of prompts. No local program, hook, background task or remote instruction loader ships with these skills. The skills never submit feedback automatically. If a connection is unavailable, the user can still work through an example in the conversation.
 
 ## Connected tool permissions
 
@@ -68,4 +82,4 @@ Research and education only, not financial advice. Investing involves risk, incl
 
 ## Support
 
-[Contact ValuEdge](https://valuedge.app/contact) · [Terms](https://valuedge.app/terms) · [Privacy](https://valuedge.app/privacy) · [Open your ValuEdge watchlist](https://valuedge.app/watchlist?utm_source=claude.ai&utm_medium=referral&utm_campaign=investing_plugin&utm_content=watchlist)
+[Contact ValuEdge](https://valuedge.app/contact) · [Terms](https://valuedge.app/terms) · [Privacy](https://valuedge.app/privacy) · [Open your ValuEdge watchlist](https://valuedge.app/watchlist)

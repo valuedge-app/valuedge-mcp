@@ -1,8 +1,8 @@
 {
   "name": "valuedge-investing",
   "displayName": "Investing & Stock Research by ValuEdge",
-  "version": "1.0.8",
-  "description": "Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist.",
+  "version": "1.0.9",
+  "description": "Screen stocks, test a fair value estimate and check portfolio concentration. Learn with supplied numbers or request ValuEdge data. Confirm each watchlist addition separately.",
   "author": {
     "name": "ValuEdge"
   },
@@ -10,8 +10,6 @@
   "license": "MIT",
   "keywords": [
     "investing",
-    "investing tools",
-    "stock investing",
     "value investing",
     "long-term investing",
     "investment research",
@@ -19,12 +17,10 @@
     "stock analysis",
     "fundamental analysis",
     "stock screener",
-    "stock valuation",
     "fair value",
     "intrinsic value",
     "margin of safety",
     "undervalued stocks",
-    "stock watchlist",
     "portfolio analysis",
     "dividend investing"
   ],
