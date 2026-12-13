@@ -1,0 +1,14 @@
+[
+  {
+    "filename": "valuedge-trading-skills-1.0.3.zip",
+    "sha256": "af5152d2ba5abdd2beced4601e14f2ce6ac754755852ae3daef488e5fd84176a",
+    "release_commit": "8ba381b0b362ebc3a9fb523ea78555e6f19657d3",
+    "plugin_root": "plugins/valuedge-trading-skills/"
+  },
+  {
+    "filename": "valuedge-investing-1.0.9.zip",
+    "sha256": "207797dccb0da08136cc56f15b3276a78491ffdd7cbca9570bd68016f3be92fd",
+    "release_commit": "734ab70cdd4319ed6f81636ed19a5da7a3ba4dea",
+    "plugin_root": "plugins/valuedge-investing/"
+  }
+]
