@@ -38,5 +38,6 @@
   "documentationUrl": "https://valuedge.app/connect",
   "supportUrl": "https://valuedge.app/contact",
   "privacyPolicyUrl": "https://valuedge.app/privacy",
-  "termsOfServiceUrl": "https://valuedge.app/terms"
+  "termsOfServiceUrl": "https://valuedge.app/terms",
+  "repository": "https://github.com/valuedge-app/valuedge-mcp/tree/release/investment-research-desk/plugins/valuedge-investment-desk"
 }
