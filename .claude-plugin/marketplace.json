@@ -11,7 +11,7 @@
     {
       "name": "valuedge-investing",
       "source": "./plugins/valuedge-investing",
-      "description": "Find undervalued stocks, compare fair-value estimates, and save ideas to your ValuEdge watchlist.",
+      "description": "Investing research for stocks and ETFs. Screen companies, test fair value against financial data, compare holdings and review trading strategies with ValuEdge.",
       "category": "finance"
     },
     {
