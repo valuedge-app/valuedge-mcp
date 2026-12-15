@@ -1,6 +1,6 @@
 # Use the denominator the question calls for
 
-Examples are synthetic. Supply one JSON object on standard input to Python 3.10+ running scripts/research.py. Use only sanitized numeric data. The functions do arithmetic on aligned observations, without checking dates or generating trades.
+Examples are synthetic. Check observation dates and align the series before calculating any statistics.
 
 ## Per trade
 

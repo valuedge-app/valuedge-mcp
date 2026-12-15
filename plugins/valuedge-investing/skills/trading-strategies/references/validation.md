@@ -4,7 +4,7 @@
 
 Declare the maximum information span of a label, including delayed executions and positions open across a split. Remove training labels whose outcomes overlap the test. Choose a gap sufficient for that purpose, audit actual timestamps and specify how existing inventory carries over. A gap cannot fix features built with future information.
 
-For Python 3.10+ scripts/research.py, one JSON object on standard input:
+Example of a rolling evaluation window
 
 ~~~json
 {"mode":"folds","n":16,"train":6,"gap":2,"test":4}
@@ -20,7 +20,7 @@ Our test adapts [Politis and Romano’s circular block method to paired differen
 {"mode":"bootstrap","returns":[0.02,-0.01,0.04,-0.03,0.02,0.03],"benchmark":[0.01,0,0.03,-0.02,0.01,0.02],"block":2,"draws":2000,"seed":17}
 ~~~
 
-Spread averages 0.333 percentage points per period. The trial with seed 17 on Python 3.12 produced empirical 5th and 95th nearest-rank percentiles of about 0 and 0.667 percentage points. They describe resampled means conditional on observed blocks. They neither forecast unseen crashes nor correct for selection. Six observations illustrate mechanics only. When every observation beats the benchmark by 1 point, every resample also wins by 1 point. This cannot rule out a shock absent from the data. If strategy selection was adaptive, repeat the entire selection inside properly nested training windows.
+Spread averages 0.333 percentage points per period. For each draw record the mean of the resampled spreads. Report the fifth and 95th percentiles only if actually computed. These bounds depend on the observed blocks. They neither forecast unseen crashes nor correct for selection. Six observations illustrate mechanics only. When every observation beats the benchmark by 1 point, every resample also wins by 1 point. This cannot rule out a shock absent from the data. If strategy selection was adaptive, repeat the entire selection inside properly nested training windows.
 
 ## Factor investing or alpha?
 

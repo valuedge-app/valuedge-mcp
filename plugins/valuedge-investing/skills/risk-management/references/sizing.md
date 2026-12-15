@@ -8,7 +8,7 @@ Use one currency and price basis. Take whole shares of unlevered linear instrume
 
 For each exit X compute loss per unit = |entry − X| + round-trip variable costs. Include spread, adverse slippage and per-share commissions once. If entry and exit are executable fills, remove costs already embedded. Let B equal equity × user risk fraction, capped by any remaining group or account loss allowance. Reserve round-trip fixed charges F before dividing. Floor max(0, B − F) divided by unit loss. Compute both sizes and take the smallest of these, floor(entry capital cap / entry), and the supplied liquidity limit. Deduct any entry fees from the available capital cap first. Zero shares means no fees. Costs that increase with quantity require re-quoting and recalculation.
 
-Illustration in dollars, piped as a single JSON object to Python 3.10+ running scripts/risk.py on standard input. All examples are hypothetical.
+Illustration in dollars. All examples are hypothetical.
 
 ~~~json
 {"mode":"size","equity":50000,"budget_fraction":0.01,"entry":50,"stop":48,"stress_exit":45,"round_trip_per_share":0.1,"fixed_fees":2,"capital_cap":10000,"liquidity_shares":120}

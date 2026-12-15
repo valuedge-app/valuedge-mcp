@@ -68,7 +68,7 @@ For the ValuEdge release branch, use the following command in a Claude Code vers
 
 ## Data, controls and limits
 
-- The plugin can perform local calculations from supplied numbers. Optional Python helpers use standard library arithmetic. Formulas and worked examples are included for environments without local execution.
+- The plugin can perform local calculations from supplied numbers. The exercises use transparent formulas, worked examples and Markdown worksheets. No local program or package installation is needed for these calculations.
 - A connected task sends the relevant request fields to ValuEdge. Depending on the task these may include symbols, filter criteria, dates, selected account records, transaction details or confirmed journal fields. Account lookups can return private holdings and history to Claude. Do not paste credentials or authentication codes. Use the authorized connection flow.
 - Account changes require your request, a preview, confirmation and the relevant permission. Examples include a watchlist change, a manual portfolio correction, a saved candidate, a journal annotation, a brokerage connection or a saved historical simulation. Records created through these operations can persist in ValuEdge. Some settings and import operations may be unavailable in your session. Review a sanitized preview before transferring any selected rows.
 - A product issue can be sent through `send_feedback` only when available and separately requested, reviewed and approved. Do not include personal or financial details, prompts, transcripts or credentials.

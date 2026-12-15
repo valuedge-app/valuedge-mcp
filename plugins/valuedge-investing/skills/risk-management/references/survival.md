@@ -18,4 +18,4 @@ Define an absorbing floor such as a minimum cash reserve, loss mandate or margin
 
 At 55% fair-payoff wins the formula yields 10%. At 49% it yields −2%. These inputs are invented for sensitivity, never estimates. Even a smaller fraction can be hazardous with dependence or an unbounded loss. Do not translate this number to a suggested position.
 
-Use scripts/risk.py with Python 3.10+ and a single plain JSON object on standard input. If payoffs vary, losing streaks cluster or a stop can gap, leave these simple probabilities out of the conclusion. Instead show sequences that would breach the floor, costs included. Ask which assumption changes after the first loss.
+If payoffs vary, losing streaks cluster or a stop can gap, leave these simple probabilities out of the conclusion. Instead show sequences that would breach the floor, costs included. Ask which assumption changes after the first loss.
