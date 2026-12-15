@@ -17,7 +17,7 @@ Begin with the customer's next-best alternative, including doing nothing or brin
 
 ## Independent field research
 
-Turn the story into three answerable questions. Use lawful public evidence provided by the user, such as dated rival filings, published customer procurement documents or public product pricing. Do not contact anyone or seek confidential information. Trace repeated claims back to a common source. A review sample may overrepresent dissatisfied customers. A distributor shipment may be unsold inventory.
+Turn the story into three answerable questions. Use dated public figures the user states, such as a rival’s unit sales or published prices. Do not contact anyone or seek confidential information. Trace repeated claims back to a common source. A review sample may overrepresent dissatisfied customers. A distributor shipment may be unsold inventory.
 
 1. Do end buyers reorder without a discount? Compare normalized quantities, returns and renewal prices.
 2. What would a competent rival need to copy? Estimate cash, time, approvals, customer acquisition and operational learning. Identify which can be purchased.

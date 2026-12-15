@@ -4,7 +4,7 @@ This original exercise follows the SEC ex-dividend explanation and an issuer dis
 
 ## Identify the cash claim
 
-Read the announcement. Capture declaration, ex, record and payment dates, declared amount, security identifier and currency. Confirm exchange calendar, due-bill status and actual entitled shares with the broker where needed. Under ordinary US cash-dividend rules a purchase on the ex-date generally misses that dividend. Large distributions and stock dividends may follow special conventions. Check the published ex-date for that event and jurisdiction. An upcoming record date alone cannot establish a claim.
+Use the stated announcement details. Capture declaration, ex, record and payment dates, declared amount, security identifier and currency. Confirm exchange calendar, due-bill status and actual entitled shares with the broker where needed. Under ordinary US cash-dividend rules a purchase on the ex-date generally misses that dividend. Large distributions and stock dividends may follow special conventions. Check the published ex-date for that event and jurisdiction. An upcoming record date alone cannot establish a claim.
 
 Separate regular cash, specials, scrip elections, fund income, realized gains and return of capital. Mark estimated fund classifications provisional. Compare NAV total return and NAV path after payouts. Returning capital can reflect tax accounting or genuine erosion. Neither conclusion follows solely from the label.
 

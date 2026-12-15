@@ -1,7 +1,7 @@
 {
   "name": "valuedge-investing",
   "displayName": "Investing & Stock Research by ValuEdge",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Investing research for stocks and ETFs. Screen companies, test fair value against financial data, compare holdings and review trading strategies with ValuEdge.",
   "author": {
     "name": "ValuEdge"

@@ -69,9 +69,20 @@ For the ValuEdge release branch, use the following command in a Claude Code vers
 ## Data, controls and limits
 
 - The plugin can perform local calculations from supplied numbers. The exercises use transparent formulas, worked examples and Markdown worksheets. No local program or package installation is needed for these calculations.
-- A connected task sends the relevant request fields to ValuEdge. Depending on the task these may include symbols, filter criteria, dates, selected account records, transaction details or confirmed journal fields. Account lookups can return private holdings and history to Claude. Do not paste credentials or authentication codes. Use the authorized connection flow.
-- Account changes require your request, a preview, confirmation and the relevant permission. Examples include a watchlist change, a manual portfolio correction, a saved candidate, a journal annotation, a brokerage connection or a saved historical simulation. Records created through these operations can persist in ValuEdge. Some settings and import operations may be unavailable in your session. Review a sanitized preview before transferring any selected rows.
-- A product issue can be sent through `send_feedback` only when available and separately requested, reviewed and approved. Do not include personal or financial details, prompts, transcripts or credentials.
+- A requested lookup sends the fields needed for that task to ValuEdge, such as the ticker, filters, dates or selected portfolio. Authorized account reads can return private holdings, journal history or plan usage. Keep credentials in the approved connection flow. This package has no install scripts, shell commands in skills, background tasks or external instruction loaders.
+- For a statement or a trade import check, type only the numbers you want to reconcile. The skills do not read attachments, extract chat history, transmit import rows or open a support ticket. Use hypothetical figures for a private exercise.
+- Ordinary stock research and portfolio checkups are read-only. For account actions ask separately, review the exact destination, fields, consequences and any known usage cost, then confirm. The account must allow the operation. Changes can persist in ValuEdge. If the service does not confirm a result, check its state before another attempt.
+
+| Requested action | Data sent to ValuEdge and possible effect |
+| --- | --- |
+| Manage a watchlist | `create_my_watchlist` and `rename_my_watchlist` use the chosen list name and applicable ID. `add_to_my_watchlist` and `remove_from_my_watchlist` can add or remove the selected security. |
+| Update a manual tracker | `record_my_portfolio_transaction` and `edit_my_portfolio_transaction` store the selected record fields. `remove_my_portfolio_transaction` and `remove_my_portfolio_holding` can delete the selected record or holding. A supported journal action on `edit_my_portfolio_transaction` saves the approved note or plan. |
+| Save a scan result | `save_trading_candidate` stores a selected candidate and its confirmed details. |
+| Link a brokerage | `connect_brokerage` begins the selected provider’s connection flow. Review permissions there before authorizing synchronization. |
+| Study a strategy | `preview_backtest` checks the proposed rules. `run_backtest` can consume allowance and store the confirmed simulation. `discover_trading_strategies` can compute and cache a requested study using a symbol, period and criteria. |
+
+## Interpreting results
+
 - Dates, coverage and price adjustments matter. Data can be delayed, daily, cached, incomplete or unavailable. Fair value is a model estimate. Backtests depend on timing, sample size, fees and assumptions. Past performance does not guarantee future results.
 - Research and education only. You make investment decisions. The plugin cannot place orders, move funds or change subscriptions.
 
