@@ -1,0 +1,42 @@
+{
+  "name": "valuedge-investment-desk",
+  "displayName": "Investment Research Desk by ValuEdge",
+  "version": "1.0.0",
+  "description": "Turn stock and ETF research into investment reports. Check financial data, test the growth implied by a price and revisit your thesis after earnings.",
+  "author": {
+    "name": "ValuEdge"
+  },
+  "homepage": "https://valuedge.app/connect",
+  "license": "MIT",
+  "keywords": [
+    "investment research",
+    "equity research",
+    "stock analysis",
+    "investing",
+    "financial data",
+    "earnings analysis",
+    "etf exposure",
+    "investment memo",
+    "investment",
+    "stocks",
+    "stock",
+    "equity",
+    "etf",
+    "investments",
+    "investing research",
+    "stock market",
+    "stock screener",
+    "stock scanner",
+    "technical analysis",
+    "portfolio analysis",
+    "stock valuation",
+    "backtesting",
+    "watchlist",
+    "dividend investing"
+  ],
+  "icon": "./.claude-plugin/icon.jpg",
+  "documentationUrl": "https://valuedge.app/connect",
+  "supportUrl": "https://valuedge.app/contact",
+  "privacyPolicyUrl": "https://valuedge.app/privacy",
+  "termsOfServiceUrl": "https://valuedge.app/terms"
+}

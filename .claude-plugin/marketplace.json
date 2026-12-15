@@ -25,6 +25,12 @@
       "source": "./plugins/valuedge-trading-skills",
       "description": "Research stock trading setups, calculate risk, test historical strategies, and review trading performance with ValuEdge.",
       "category": "finance"
+    },
+    {
+      "name": "valuedge-investment-desk",
+      "source": "./plugins/valuedge-investment-desk",
+      "description": "Turn stock and ETF research into investment reports. Check financial data, test the growth implied by a price and revisit your thesis after earnings.",
+      "category": "finance"
     }
   ]
 }
